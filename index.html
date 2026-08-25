@@ -3,69 +3,113 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1.0">
-    <title>Document</title>
+    <title>Raymond Diaz Purba - Landing Page Pribadi</title>
+    <meta name="description" content="Landing page pribadi Raymond Diaz Purba, mahasiswa Ilmu Komputer Universitas Negeri Medan. Berisi profil, hobi, pendidikan, dan kontak.">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
-        <div id="menu">
+        <nav id="menu">
             <ul>
-                <li><a href="#Home">Home</a></li>
+                <li><a href="#landing">Home</a></li>
                 <li><a href="#About">About</a></li>
                 <li><a href="#Hobby">Hobby</a></li>
                 <li><a href="#Contact">Contact</a></li>
                 <li><a href="#Education">Education</a></li>
-                <li><button>Get Started</button></li>
+                <li><button type="button">Get Started</button></li>
             </ul>
-        </div>
+        </nav>
     </header>
 
-    <div id="main">
-        <div id="landing">
-         <img src="image/foto.jpeg" alt="Foto Profile Raymond" width="200">
-         <h1>Raymond Diaz Purba</h1>
-         <p>Mahasiswa Universitas Negeri Medan</p>
-         <p>Mahasiswa Prodi Ilmu Komputer</p>
-         <a href="#Contact">Hubungi Saya</a>
-        </div>
-    </div>
-        <fieldset id="Contact">
-            <legend>Contact</legend>
-            <p>Email : <a href="mailto:raymondpurba19@gmail.com">raymondpurba19@gmail.com</a></p>
-            <p>WhatsApp :<a href="https://wa.me/6282146919858">+62 821-4691-9858</a></p>
-            <p>Instagram: <a href="https://instagram.com/remonprb">@remonprb</a></p>
-        </fieldset>
-        <fieldset id="Hobby">
-            <legend>Hobby</legend>
-                <p>Bermain Game: Suka main game fps kaya valorant dan juga suka game moba contohnya mobile legend</p>
-                <p>Tennis Meja: Main santai bareng keluarga tiap akhir pekan</p>
-                <p>Nonton Film: Suka nonton film bergenre action dan fiksi</p>
-        </fieldset>
-        <fieldset id="About">
-            <legend>About</legend>
+    <main>
+        <section id="landing">
+            <figure>
+                <img src="image/foto.jpeg" alt="Foto Profile Raymond" width="200">
+                <figcaption>Raymond Diaz Purba</figcaption>
+            </figure>
+            <h1>Raymond Diaz Purba</h1>
+            <p>Mahasiswa Universitas Negeri Medan</p>
+            <p>Mahasiswa Prodi Ilmu Komputer</p>
+            <a href="#Contact">Hubungi Saya</a>
+        </section>
+
+        <section id="About">
+            <h2>About</h2>
             <p>Halo, saya Raymond Diaz Purba, mahasiswa Ilmu Komputer di Universitas Negeri Medan yang memiliki ketertarikan pada teknologi dan pemrograman. Saya merupakan anak dari keluarga dengan empat bersaudara. Ayah saya bekerja di PLN, sedangkan ibu saya adalah seorang ibu rumah tangga.</p>
-        </fieldset>
-        <fieldset id="Education">
-            <legend>Education</legend>
+        </section>
 
-            <h2>SD</h2>
-            <p>Santa Maria Pekanbaru | 2013</p>
-            <p>Kalam Kudus Pematangsiantar | 2014-2015</p>
-            <p>Xaverius C Ambon | 2016-2017</p>
-            <p>Cinta Rakyat 2 | 2018</p>
+        <section id="Hobby">
+            <h2>Hobby</h2>
+            <article>
+                <h3>Bermain Game</h3>
+                <p>Suka main game FPS kaya Valorant dan juga suka game MOBA contohnya Mobile Legend.</p>
+            </article>
+            <article>
+                <h3>Tenis Meja</h3>
+                <p>Main santai bareng keluarga tiap akhir pekan.</p>
+            </article>
+            <article>
+                <h3>Nonton Film</h3>
+                <p>Suka nonton film bergenre action dan fiksi.</p>
+            </article>
+        </section>
 
-            <h2>SMP</h2>
-            <p>Maria Immaculata Tangerang | 2019-2022</p>
+        <section id="Education">
+            <h2>Education</h2>
 
-             <h2>SMA</h2>
-            <p>SMAK Penabur Kota Tangerang | 2022-2025</p>
+            <h3>SD</h3>
+            <p>Santa Maria Pekanbaru | <time datetime="2013">2013</time></p>
+            <p>Kalam Kudus Pematangsiantar | <time datetime="2014">2014</time>-<time datetime="2015">2015</time></p>
+            <p>Xaverius C Ambon | <time datetime="2016">2016</time>-<time datetime="2017">2017</time></p>
+            <p>Cinta Rakyat 2 | <time datetime="2018">2018</time></p>
 
-            <h2>Perguruan Tinggi</h2>
-            <p>Universitas Negeri Medan - Ilmu Komputer | 2025 - sekarang</p>
-        </fieldset>
+            <h3>SMP</h3>
+            <p>Maria Immaculata Tangerang | <time datetime="2019">2019</time>-<time datetime="2022">2022</time></p>
+
+            <h3>SMA</h3>
+            <p>SMAK Penabur Kota Tangerang | <time datetime="2022">2022</time>-<time datetime="2025">2025</time></p>
+
+            <h3>Perguruan Tinggi</h3>
+            <p>Universitas Negeri Medan - Ilmu Komputer | <time datetime="2025">2025</time> - sekarang</p>
+        </section>
+
+        <section id="Contact">
+            <h2>Contact</h2>
+            <p>Email : <a href="mailto:raymondpurba19@gmail.com">raymondpurba19@gmail.com</a></p>
+            <p>WhatsApp : <a href="https://wa.me/6282146919858">+62 821-4691-9858</a></p>
+            <p>Instagram: <a href="https://instagram.com/remonprb">@remonprb</a></p>
+
+            <form id="contact-form" action="#" method="post">
+                <h3>Kirim Pesan</h3>
+                <div>
+                    <label for="nama">Nama</label>
+                    <input type="text" id="nama" name="nama" required minlength="3" placeholder="Nama lengkap kamu">
+                </div>
+                <div>
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required placeholder="email@contoh.com">
+                </div>
+                <div>
+                    <label for="tanggal">Tanggal ingin dihubungi</label>
+                    <input type="date" id="tanggal" name="tanggal">
+                </div>
+                <div>
+                    <label for="pesan">Pesan</label>
+                    <textarea id="pesan" name="pesan" rows="4" required minlength="10" placeholder="Tulis pesan kamu di sini..."></textarea>
+                </div>
+                <button type="submit">Kirim Pesan</button>
+            </form>
+        </section>
+    </main>
+
+    <aside>
+        <h2>Fun Fact</h2>
+        <p>Selain kuliah, saya aktif nge-grind rank di Valorant setiap akhir pekan.</p>
+    </aside>
+
     <footer>
-    <p>Terima kasih sudah berkunjung!</p>
-    <p>&copy; 2026 Raymond Diaz Purba. All rights reserved.</p>
-</footer>    
-
+        <p>Terima kasih sudah berkunjung!</p>
+        <p>&copy; 2026 Raymond Diaz Purba. All rights reserved.</p>
+    </footer>
 </body>
 </html>
